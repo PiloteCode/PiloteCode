@@ -2,6 +2,7 @@
    Noir profond, tuiles gris foncé, bleu électrique, méta en mono, tramage pixel. */
 @font-face { font-family: Geist; src: url(/fonts/geist.woff2); font-weight: 100 900; }
 @font-face { font-family: "Geist Mono"; src: url(/fonts/geist-mono.woff2); font-weight: 100 900; }
+@font-face { font-family: "Source Sans"; src: url(/fonts/source-sans.woff2); font-weight: 200 900; } /* au plus près de la police d'Adobe */
 
 :root {
   --papier: #07080b;

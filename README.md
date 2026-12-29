@@ -41,6 +41,10 @@
 </p>
 
 <p align="center">
+  <a href="https://www.youtube.com/@FuzeIII"><img src="./assets/montage.gif" width="830" alt="Video editing in Premiere Pro, for Fuze III and Recube. The playhead crosses three clips while the program monitor plays 5 seconds of a video that is not out yet: the astronaut under cherry trees, by a lake, then in the plains."></a>
+</p>
+
+<p align="center">
   <a href="https://pilotecode.com/projets/pilotehost"><img src="./assets/pilotehost.gif" width="410" alt="PiloteHost: my own hosting panel, built to replace Plesk. A git push builds an app, puts it online, and the eight services of the panel light up."></a>
   <a href="https://github.com/PiloteCode/OBSControl"><img src="./assets/obscontrol.gif" width="410" alt="OBSControl 2.0: Claude drives OBS Studio. A sentence asks for a break scene, three tools run, and the scene changes while Twitch and YouTube are live."></a>
 </p>
@@ -61,13 +65,12 @@
 </p>
 
 <p align="center">
-  <a href="https://www.youtube.com/@FuzeIII"><img src="./assets/montage.gif" width="410" alt="Video editing for Fuze III, and media for Recube. A playhead crosses a timeline and the picture cuts from shot to shot."></a>
   <a href="https://pilotecode.com"><img src="./assets/pilotecode.gif" width="410" alt="pilotecode.com, my portfolio. Its hidden terminal answers neofetch, then refuses to show secret.txt."></a>
+  <a href="https://github.com/PiloteCode/PiloteShopping"><img src="./assets/pilote-shopping.gif" width="410" alt="Pilote Shopping, 2022 to 2025: my first online shop, on a CMS written by hand in PHP. Closed, and its code is public."></a>
 </p>
 
 <p align="center">
   <a href="https://pilotecode.com/projets"><img src="./assets/secret.gif" width="410" alt="Secret project, linked to Fuze III. Every line is redacted, and access is denied."></a>
-  <a href="https://github.com/PiloteCode/PiloteShopping"><img src="./assets/pilote-shopping.gif" width="410" alt="Pilote Shopping, 2022 to 2025: my first online shop, on a CMS written by hand in PHP. Closed, and its code is public."></a>
 </p>
 
 <details>

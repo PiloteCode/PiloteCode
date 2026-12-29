@@ -38,8 +38,8 @@ const workers = Number(flag('workers', 3)) // scènes à la fois
 const PAGES = Number(flag('pages', 4)) // pages par scène
 const keep = Number(flag('keep', 0)) // garder les images dans frames/
 
-const MIME = { '.js': 'text/javascript', '.css': 'text/css', '.svg': 'image/svg+xml', '.webp': 'image/webp', '.png': 'image/png', '.woff2': 'font/woff2', '.html': 'text/html' }
-const FONTS = { '/fonts/geist.woff2': 'geist/dist/fonts/geist-sans/Geist-Variable.woff2', '/fonts/geist-mono.woff2': 'geist/dist/fonts/geist-mono/GeistMono-Variable.woff2' }
+const MIME = { '.js': 'text/javascript', '.css': 'text/css', '.svg': 'image/svg+xml', '.webp': 'image/webp', '.png': 'image/png', '.json': 'application/json', '.woff2': 'font/woff2', '.html': 'text/html' }
+const FONTS = { '/fonts/geist.woff2': 'geist/dist/fonts/geist-sans/Geist-Variable.woff2', '/fonts/geist-mono.woff2': 'geist/dist/fonts/geist-mono/GeistMono-Variable.woff2', '/fonts/source-sans.woff2': '@fontsource-variable/source-sans-3/files/source-sans-3-latin-wght-normal.woff2' }
 const server = http.createServer((req, res) => {
   const url = new URL(req.url, 'http://x').pathname
   let file
