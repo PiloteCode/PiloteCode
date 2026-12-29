@@ -1,0 +1,19 @@
+{
+  "name": "pilotecode-readme-studio",
+  "private": true,
+  "type": "module",
+  "description": "Dessine les GIF et les boutons du README de profil, dans le style de pilotecode.com.",
+  "scripts": {
+    "gifs": "node render.mjs",
+    "boutons": "node boutons.mjs"
+  },
+  "dependencies": {
+    "ffmpeg-static": "5.3.0",
+    "geist": "1.10.0",
+    "gifsicle": "7.0.1",
+    "lucide-static": "1.96.0",
+    "playwright-core": "1.66.0",
+    "sharp": "0.35.6",
+    "simple-icons": "16.42.0"
+  }
+}
