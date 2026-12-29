@@ -41,7 +41,7 @@
 </p>
 
 <p align="center">
-  <a href="https://www.youtube.com/@FuzeIII"><img src="./assets/montage.gif" width="830" alt="Video editing in Premiere Pro, for Fuze III and Recube. The playhead crosses three clips while the program monitor plays 5 seconds of a video that is not out yet: the astronaut under cherry trees, by a lake, then in the plains."></a>
+  <a href="https://www.youtube.com/@FuzeIII"><img src="./assets/montage.gif" width="830" alt="Video editing in Premiere Pro, for Fuze III and Recube. The playhead crosses three clips while the program monitor plays a 5-second edit: the astronaut under cherry trees, by a lake, then in the plains."></a>
 </p>
 
 <p align="center">

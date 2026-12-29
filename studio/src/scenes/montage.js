@@ -68,7 +68,7 @@ const css = `
   .pr .p { position: absolute; background: #1d1d1d; overflow: hidden }
   .pr .onglets { left: 10px; right: 8px; top: 6px; display: flex; gap: 15px; align-items: center; white-space: nowrap }
   .pr .onglets span { padding-bottom: 3px; display: inline-flex; align-items: center; gap: 6px }
-  .pr .onglets .on { color: #e8e8e8; box-shadow: 0 1.2px #b8b8b8 }
+  .pr .onglets .on { color: #e8e8e8; border-bottom: 1.2px solid #b8b8b8; margin-bottom: -1.2px }
   .pr .tc { color: #2c9bf2; font-weight: 700; font-size: 9px; letter-spacing: .02em; font-variant-numeric: tabular-nums }
   .pr .champ { background: #0e0e0e; border: 1px solid #333; border-radius: 3px; display: flex; align-items: center; justify-content: space-between; padding: 0 4px }
   .pr .btn { width: 14px; height: 13px; border-radius: 3px; display: grid; place-items: center }
@@ -109,7 +109,7 @@ export default {
     <article class="case montage fill"><div class="pr">
       <div class="p" style="left:0;top:0;width:${W}px;height:23px">
         <span style="left:15px;top:6px;color:#d0d0d0">${ic('home', 11)}</span>
-        <span style="left:43px;top:6.5px;font-size:9px">Import</span><span style="left:77px;top:6.5px;font-size:9px;font-weight:700;color:#fff;box-shadow:0 1.5px #fff">Edit</span><span style="left:102px;top:6.5px;font-size:9px">Export</span>
+        <span style="left:43px;top:6.5px;font-size:9px">Import</span><span style="left:77px;top:6.5px;font-size:9px;font-weight:700;color:#fff;border-bottom:1.5px solid #fff">Edit</span><span style="left:102px;top:6.5px;font-size:9px">Export</span>
         <span style="left:0;right:0;top:6.5px;text-align:center;font-size:9px">Fuze_III.prproj</span>
         <span style="right:104px;top:4.5px;background:#116bdc;color:#fff;font-weight:700;font-size:8.5px;border-radius:9px;padding:2px 9px 2.5px">Share</span>
         <span style="right:16px;top:6px;display:flex;gap:13px;color:#c4c4c4">${ic('espace', 11)}${ic('partage', 11)}${ic('barres', 11)}${ic('plein', 10)}</span>
@@ -125,7 +125,7 @@ export default {
       </div>
 
       <div class="p" style="left:198px;top:25px;width:406px;height:265px">
-        <div class="onglets">${onglet('Source: (no clips)')}${onglet('Program: Teaser', 1)}</div>
+        <div class="onglets">${onglet('Source: (no clips)')}${onglet('Program: Edit', 1)}</div>
         <canvas class="film" width="480" height="270" style="left:43px;top:22px;width:320px;height:180px"></canvas>
         <span class="tc t1" style="left:12px;top:206px"></span><span class="champ" style="left:70px;top:205px;width:46px;height:12px">Fit${ic('bas', 7)}</span>
         <span class="champ" style="right:81px;top:205px;width:40px;height:12px">Full${ic('bas', 7)}</span><span style="right:64px;top:206.5px;color:#c4c4c4">${ic('cle', 9)}</span><span class="tc" style="right:11px;top:206px;color:#c8c8c8">00:00:05:00</span>
@@ -148,7 +148,7 @@ export default {
       <div class="p" style="left:0;top:292px;width:32px;height:151px">${outils.map((o, i) => `<span style="left:7.5px;top:${5 + i * 17.6}px;width:17px;height:16px;border-radius:4px;display:grid;place-items:center;${i ? 'color:#c2c2c2' : 'background:#056ce6;color:#fff'}">${ic(o, 10.5)}</span>`).join('')}</div>
 
       <div class="p tl" style="left:34px;top:292px;width:758px;height:151px">
-        <span style="left:9px;top:5px;color:#e0e0e0;display:flex;gap:7px;align-items:center"><b style="font-weight:400;font-size:8px">×</b>Teaser ${ic('menu', 7)}</span>
+        <span style="left:9px;top:5px;color:#e0e0e0;display:flex;gap:7px;align-items:center"><b style="font-weight:400;font-size:8px">×</b>Edit ${ic('menu', 7)}</span>
         <span class="tc t2" style="left:10px;top:16px;font-size:10px"></span>
         <span style="left:9px;top:29.5px;display:flex;gap:4px;color:#c4c4c4;align-items:center"><i class="btn on">${ic('imbrique', 9)}</i><i class="btn on">${ic('aimant', 8.5)}</i><i class="btn on">${ic('lie', 9)}</i><i class="btn">${ic('repere', 9)}</i><i class="btn">${ic('cle', 9)}</i><b style="font-size:6px;border:1px solid #8a8a8a;border-radius:2px;padding:0 1.5px;color:#9a9a9a">CC</b></span>
         <svg style="left:${X0}px;top:26px" width="610" height="18">${Array.from({ length: 56 }, (_, i) => `<rect x="${(i * PPS) / 10}" y="${i % 10 ? 13 : 9}" width=".8" height="${i % 10 ? 3 : 7}" fill="#8a8a8a"/>`).join('')}</svg>
@@ -171,7 +171,7 @@ export default {
     </div>
     <div class="bas">
       <div class="ident abs" style="left:22px;top:20px;display:flex;align-items:center;gap:13px"><span class="logo" style="width:43px;height:43px;background:#00005b;display:grid;place-items:center"><b style="font:700 21px/1 'Source Sans',sans-serif;color:#9999ff;letter-spacing:-.02em">Pr</b></span><div><div class="titre" style="font-size:29px">Video editing</div><div class="meta" style="margin-top:6px">Freelance · Fuze III, Recube</div></div></div>
-      <p class="abs" style="left:372px;right:24px;top:14px;font-size:13.5px;line-height:1.42;color:var(--encre-2)">I edit videos for Fuze III, and produce media for Recube, the studio behind Paladium and NationsGlory. <span style="color:var(--encre)">On screen: 5 seconds of a video that is not out yet.</span></p>
+      <p class="abs" style="left:420px;right:24px;top:22px;font-size:13.5px;line-height:1.42;color:var(--encre-2)">I edit videos for Fuze III, and produce media for Recube, the studio behind Paladium and NationsGlory.</p>
     </div></article>`
   },
   async play(root) {
@@ -224,7 +224,7 @@ export default {
       $('.mini', root).style.transform = `translateX(${(u / 5) * 385}px)`
       const p = PLANS.find((q) => u < q.b)
       $('.src', root).textContent = `Source • ${p.nom}`
-      $('.seq', root).textContent = `Teaser • ${p.nom}`
+      $('.seq', root).textContent = `Edit • ${p.nom}`
       $('.zoom', root).textContent = (p.zoom[0] + (p.zoom[1] - p.zoom[0]) * clamp((u - p.a) / (p.b - p.a))).toFixed(1)
       // le vumètre suit la voix, avec une retombée
       const n = Math.max(niveau(u), niveau(u - 0.08) * 0.8, niveau(u - 0.16) * 0.6, 0.12)
