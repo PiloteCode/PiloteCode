@@ -69,7 +69,7 @@
 </p>
 
 <p align="center">
-  <a href="https://pilotecode.com"><img src="./assets/pilotecode.gif" width="410" alt="pilotecode.com, my portfolio. Its hidden terminal answers neofetch, then refuses to show secret.txt."></a>
+  <a href="https://pilotecode.com"><img src="./assets/pilotecode.gif" width="410" alt="pilotecode.com, my site. The list of my products goes by, one a second. Next to it, Pilote, my Minecraft character, writes code at his desk and checks a video edit on his second screen."></a>
   <a href="https://github.com/PiloteCode/PiloteShopping"><img src="./assets/pilote-shopping.gif" width="410" alt="Pilote Shopping, 2022 to 2025: my first online shop, on a CMS written by hand in PHP. Closed, and its code is public."></a>
 </p>
 
@@ -94,7 +94,7 @@
 | [Faithful PiloteEdition](https://github.com/PiloteCode/faithful-piloteedition) | A texture pack for Paladium, in three versions. Open source. | Pixel art, GLSL |
 | [ArubaSaver](https://pilotecode.com/projets/arubasaver) | Backups and monitoring for Aruba network switches. Client work, so the code stays private. | Next.js, Node.js |
 | [PiloteBoard](https://pilotecode.com/projets/piloteboard) | Time tracking and invoicing in a light Windows app, with local data only. | Tauri, Rust, SQLite |
-| [pilotecode.com](https://pilotecode.com) | My portfolio, with live stats and a hidden terminal. | Next.js, GSAP |
+| [pilotecode.com](https://pilotecode.com) | My site: every project, my GitHub and Claude figures, and how to hire me for code or a video edit. | Next.js, GSAP, Blender |
 | [Pilote Shopping](https://github.com/PiloteCode/PiloteShopping) | My first online shop, from 2022 to 2025. Closed, code public. | PHP |
 | Secret project | Linked to Fuze III. That is all I can say. | |
 
