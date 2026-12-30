@@ -1,6 +1,6 @@
 <!-- The GIFs and buttons live in ./assets. They are drawn by ./studio, one scene per project: npm install, then node render.mjs. -->
 <p align="center">
-  <a href="https://pilotecode.com"><img src="./assets/hero.gif" width="830" alt="Pilote Production: freelance developer in Strasbourg, video editor for Fuze III, maker of UsageMeter and leader of the FuzeFaction. The logos of my projects orbit around a cube-shaped Minecraft head."></a>
+  <a href="https://pilotecode.com"><img src="./assets/hero.gif" width="830" alt="Pilote Production: freelance developer in Strasbourg, video editor for Fuze III, maker of UsageMeter and IsItVibed, and leader of the FuzeFaction. The logos of my projects orbit around a cube-shaped Minecraft head."></a>
 </p>
 
 <p align="center">
@@ -34,6 +34,10 @@
   <img alt="Rating on Chrome" src="https://img.shields.io/chrome-web-store/rating/hogiifbepjnfjaikjfifaacppefnjblg?style=flat-square&label=rating&color=22c55e&labelColor=161a21">
   <img alt="Users on Firefox" src="https://img.shields.io/amo/users/usagemeter?style=flat-square&logo=firefoxbrowser&logoColor=white&label=Firefox&color=22c55e&labelColor=161a21">
   <img alt="Version of the extension" src="https://img.shields.io/chrome-web-store/v/hogiifbepjnfjaikjfifaacppefnjblg?style=flat-square&label=version&color=22c55e&labelColor=161a21">
+</p>
+
+<p align="center">
+  <a href="https://beta.usagemeter.app/en?utm_source=github&utm_medium=profile&utm_campaign=creator_readme"><img src="./assets/isitvibed.gif" width="830" alt="IsItVibed, in beta: may contain traces of AI. Websites sold as groceries go through a supermarket till. The scanner reads a box of Landing Crunch, 99%, AI did it all; a homemade blog, 3%, made by hand; then a fragile app, recalled because its OpenAI key is in the code."></a>
 </p>
 
 <p align="center">
@@ -80,6 +84,7 @@
 | Project | What it is | Built with |
 | --- | --- | --- |
 | [UsageMeter](https://usagemeter.app/?utm_source=github&utm_medium=profile&utm_campaign=creator_readme) | Your AI limits side by side, the time you will be blocked, and where to continue. Extension, PC app and site. | Vue, Next.js, Rust, Tauri |
+| [IsItVibed](https://beta.usagemeter.app/en?utm_source=github&utm_medium=profile&utm_campaign=creator_readme) | A Chrome extension that tells whether an AI made a site, with which tool, on what stack, and which API keys were left in its code. Everything runs in the browser. In beta. | React, TypeScript, Next.js, Blender |
 | [FuzeFaction](https://fuzefaction.fr) | Fuze III's faction on Paladium: a Discord bot with 22 modules, its web panel and its site. | discord.js, Next.js, Claude |
 | [PiloteHost](https://pilotecode.com/projets/pilotehost) | A hosting panel that replaces Plesk: sites, DNS, mail, databases, containers, game servers, VMs and backups. | Next.js, PostgreSQL, Go, Docker |
 | [OBSControl](https://github.com/PiloteCode/OBSControl) | OBS Studio driven by Claude, with 69 MCP tools, multistream and a Twitch bot. Open source. | Rust, Slint, C++ |
@@ -99,6 +104,7 @@
 
 ## `02` &nbsp;What's new in December 2026
 
+- **Dec 30** &nbsp;IsItVibed 1.3, my new Chrome extension, is in beta. It reads the label of a website: made by an AI or not, with what, and which keys were left lying in its code. It is free and needs no account. [Try it](https://beta.usagemeter.app/en/download?utm_source=github&utm_medium=profile&utm_campaign=creator_readme)
 - **Dec 25** &nbsp;UsageMeter 1.9 follows ChatGPT & Codex, Gemini and Grok next to Claude. When one blocks you, it shows where to continue. [The whole story](https://usagemeter.app/en/blog/usagemeter-all-your-ai-limits?utm_source=github&utm_medium=profile&utm_campaign=creator_readme)
 - **Dec 25** &nbsp;UsageMeter Link 1.0, the PC app, was redone from scratch: resume a Claude Code or Codex session in one click, and see your day project by project.
 - **Dec 17** &nbsp;PiloteHost runs Docker containers: Node.js, Bun, Python, Go, Deno or any public image, deployed from Git.

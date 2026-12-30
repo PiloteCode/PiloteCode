@@ -2,8 +2,8 @@
 import { $, $$, E, TAU, blinks, caretOn, dither, lerp, poseHead, pulse, put, seg, step, tons, typed, voxelHead, wave } from '/kit.js'
 
 const T = 7.8
-const ROLES = ['freelance developer', 'video editor for Fuze III', 'maker of UsageMeter', 'leader of the FuzeFaction']
-const LOGOS = ['usagemeter.webp', 'fuzefaction.webp', 'pilotehost.svg', 'obscontrol.webp', 'pilotefx.svg', 'pilotesupport.svg', 'grandutility.svg', 'arubasaver.svg']
+const ROLES = ['freelance developer', 'video editor for Fuze III', 'maker of UsageMeter and IsItVibed', 'leader of the FuzeFaction']
+const LOGOS = ['usagemeter.webp', 'isitvibed.svg', 'fuzefaction.webp', 'pilotehost.svg', 'obscontrol.webp', 'pilotefx.svg', 'pilotesupport.svg', 'grandutility.svg', 'arubasaver.svg']
 
 const CX = 640
 const CY = 134
